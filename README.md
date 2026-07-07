@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Prajeet👋
 
-<!--
-**prajeetrajendran/prajeetrajendran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently an undergraduate student at the University of Sydney, majoring in **Biochemistry & Molecular Biology** and **Data Science**.
 
-Here are some ideas to get you started:
+## 🔬 About Me 
+I'm passionate about using computational methods to solve biological problems. 
+My interests include: - Bioinformatics - Computational Biology - Genomics - Machine Learning - Biological Data Analysis I'm currently building a portfolio of projects that combine programming, statistics, and molecular biology. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills 
+### Languages - Python - R - SQL 
+### Data Science 
+pandas - NumPy - matplotlib - Jupyter Notebook 
+
+### Biology 
+Molecular Biology - Biochemistry - Genetics - Protein Structure Analysis 
+
+
+## 📂 Featured Projects 
+I'm currently adding projects including: - 3D Protein Structure Annotation - Biological Data Analysis - Computational Modelling - SQL Data Projects - Python Data Science Projects 
+
